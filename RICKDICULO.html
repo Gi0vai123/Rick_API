@@ -1,12 +1,24 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Seu personagem do dia</title>
     <link rel="stylesheet" href="E-E-ASSIMQUEANOTICIAVOA.css">
 </head>
+
 <body>
+    <header class="topo-site">
+        <h1>Rick_API</h1>
+        <nav class="menu-header">
+            <a href="#portal">Portal</a>
+            <a href="#painel-personagens">Galeria</a>
+            <a href="sobre.html">Sobre</a>
+        </nav>
+
+    </header>
+
     <h1>Seu personagem do dia</h1>
 
     <div class="portal-container">
@@ -26,14 +38,20 @@
     </div>
 
     <section class="painel-externo">
-        <div class="titulo-container" >
+        <div class="titulo-container">
             <h2 class="titulo-painel">Galeria de Personagens</h2>
             <button id="botao-rerolar">⟳</button>
         </div>
         <div id="painel-personagens" class="painel-grid"></div>
     </section>
 
+    <footer class="rodape-site">
+        <p>Página realizada por Giovani Ribeiro — <span id="ano-atual"></span></p>
+    </footer>
+
+
 
     <script src="CAOQUELABRANAOMORTY.js"></script>
 </body>
+
 </html>

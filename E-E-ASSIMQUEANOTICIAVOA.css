@@ -43,9 +43,17 @@ h1 {
 }
 
 @keyframes pulsar {
-    0% { filter: drop-shadow(0 0 8px var(--verde-portal)); }
-    50% { filter: drop-shadow(0 0 20px var(--verde-portal-escuro)); }
-    100% { filter: drop-shadow(0 0 8px var(--verde-portal)); }
+    0% {
+        filter: drop-shadow(0 0 8px var(--verde-portal));
+    }
+
+    50% {
+        filter: drop-shadow(0 0 20px var(--verde-portal-escuro));
+    }
+
+    100% {
+        filter: drop-shadow(0 0 8px var(--verde-portal));
+    }
 }
 
 .cartao {
@@ -203,16 +211,26 @@ h1 {
     box-shadow: 0 10px 30px rgba(138, 255, 168, 0.08);
 }
 
-.tema-rick .thumb { border-color: var(--verde-portal); }
-.tema-rick .nome { color: var(--verde-portal); }
+.tema-rick .thumb {
+    border-color: var(--verde-portal);
+}
+
+.tema-rick .nome {
+    color: var(--verde-portal);
+}
 
 .tema-morty {
     border: 2px solid var(--amarelo-portal);
     box-shadow: 0 10px 30px rgba(255, 209, 102, 0.07);
 }
 
-.tema-morty .thumb { border-color: var(--amarelo-portal-escuro); }
-.tema-morty .nome { color: var(--amarelo-portal); }
+.tema-morty .thumb {
+    border-color: var(--amarelo-portal-escuro);
+}
+
+.tema-morty .nome {
+    color: var(--amarelo-portal);
+}
 
 .botao-favorito {
     position: absolute;
@@ -263,4 +281,51 @@ h1 {
     .linha-info {
         align-items: center;
     }
+}
+
+.topo-site {
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+    background: #0a1b2e;
+    border-bottom: 3px solid var(--verde-portal);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.5);
+}
+
+.topo-site h1 {
+    margin: 0;
+    font-size: 32px;
+    color: var(--verde-portal);
+    text-shadow: 0 0 10px var(--verde-portal), 0 0 20px var(--verde-portal-escuro);
+}
+
+.rodape-site {
+    margin-top: 40px;
+    padding: 20px 0;
+    text-align: center;
+    background: #0a1b2e;
+    border-top: 3px solid var(--verde-portal);
+    color: var(--texto);
+    font-size: 16px;
+    letter-spacing: 1px;
+    box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.5);
+}
+
+.menu-header {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu-header a {
+    color: var(--verde-portal);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.menu-header a:hover {
+    color: var(--amarelo-portal);
+    text-shadow: 0 0 6px var(--amarelo-portal-escuro);
 }

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sobre o Projeto</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #041220;
+            color: #e6ffe6;
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+            line-height: 28px;
+        }
+
+        h1 {
+            color: #8eff9b;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #8eff9b;
+            margin-top: 30px;
+            border-bottom: 2px solid #8eff9b;
+            padding-bottom: 6px;
+        }
+
+        p {
+            margin-bottom: 18px;
+            font-size: 18px;
+        }
+
+        code {
+            background: #0b1a2c;
+            padding: 4px 6px;
+            border-radius: 4px;
+            border: 1px solid #8eff9b44;
+            display: inline-block;
+            margin-top: 6px;
+        }
+
+        a {
+            color: #ffd166;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Sobre o Projeto - Consumo de API e Manipulação DOM</h1>
+
+    <h2>O que é uma API e como funciona o consumo de dados em tempo real</h2>
+    <p>
+        Uma API (Application Programming Interface) é uma interface que permite a comunicação entre sistemas diferentes.
+        No contexto do desenvolvimento web, APIs fornecem dados estruturados normalmente em formato JSON, permitindo que
+        sites e aplicações busquem informações externas automaticamente.
+    </p>
+    <p>
+        No consumo de dados em tempo real, o navegador envia requisições HTTP usando funções como <code>fetch()</code>.
+        Essa função acessa a API, obtém os dados e devolve para o JavaScript, que atualiza a interface imediatamente
+        sem recarregar a página.
+    </p>
+
+    <h2>DOM Manipulation e criação de elementos dinâmicos</h2>
+    <p>
+        O DOM (Document Object Model) é a representação da estrutura da página em forma de árvore.
+        O JavaScript consegue manipular essa estrutura criando, removendo e alterando elementos HTML em tempo real.
+    </p>
+    <p>Exemplos comuns usados no projeto:</p>
+    <p><code>document.createElement('div')</code> - cria um novo elemento HTML</p>
+    <p><code>element.appendChild(novoElemento)</code> - adiciona um elemento dentro de outro</p>
+    <p><code>element.textContent</code> - altera o texto de um elemento</p>
+
+    <h2>Funções essenciais utilizadas</h2>
+    <p>
+        <strong>fetch()</strong><br>
+        Usada para buscar dados externos:
+    </p>
+    <code>fetch('https://rickandmortyapi.com/api/character/1')</code>
+
+    <p>
+        <strong>then()</strong><br>
+        Encadeia ações após a resposta da API:
+    </p>
+    <code>fetch(url).then(resp =&gt; resp.json())</code>
+
+    <p>
+        <strong>createElement()</strong><br>
+        Cria novos elementos que serão adicionados dinamicamente aos cards.
+    </p>
+
+    <p>
+        <strong>appendChild()</strong><br>
+        Insere esses elementos na página.
+    </p>
+
+    <h2>Motivo da escolha da API</h2>
+    <p>
+        A API de "Rick and Morty" foi escolhida por ser aberta, gratuita e extremamente usada em estudos de consumo de
+        API.
+        Ela possui respostas rápidas, grande variedade de personagens e estrutura simples.
+        Além disso, facilita projetos visuais por possuir imagens, espécies, status, localização e outras informações
+        úteis.
+    </p>
+
+    <h2>Regras de acesso e documentação da API</h2>
+    <p>
+        A API do Rick and Morty é totalmente pública.
+    </p>
+    <p>
+        • Não exige token de acesso.<br>
+        • Não possui limite rígido de requisições para testes.<br>
+        • Usa endpoints simples como:
+    </p>
+
+    <code>https://rickandmortyapi.com/api/character</code>
+
+    <p>
+        A resposta vem estruturada em JSON com campos como:
+    </p>
+
+    <code>
+{
+  "id": 1,
+  "name": "Rick Sanchez",
+  "status": "Alive",
+  "species": "Human",
+  "origin": { "name": "Earth" },
+  "image": "url"
+}
+</code>
+
+    <p>
+        A documentação oficial fica em:
+        <a href="https://rickandmortyapi.com/documentation" target="_blank">rickandmortyapi.com/documentation</a>
+    </p>
+
+</body>
+
+</html>

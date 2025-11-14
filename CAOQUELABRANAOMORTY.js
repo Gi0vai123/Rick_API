@@ -154,4 +154,6 @@ async function montarCards() {
 
 document.addEventListener('DOMContentLoaded', montarCards);
 
+document.getElementById("ano-atual").textContent = new Date().getFullYear();
+
 botaoRerolar.addEventListener('click', montarCards);
