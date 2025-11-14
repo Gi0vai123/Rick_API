@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seu personagem do dia</title>
+    <link rel="stylesheet" href="E-E-ASSIMQUEANOTICIAVOA.css">
+</head>
+<body>
+    <h1>Seu personagem do dia</h1>
+
+    <div class="portal-container">
+        <img id="portal" src="img/portal.png" alt="Portal Rick and Morty">
+    </div>
+
+    <div id="cartao" class="cartao oculto">
+        <img id="imagem-personagem" src="" alt="Personagem">
+        <h2 id="nome-personagem"></h2>
+        <div class="info-linha">
+            <span id="status-personagem"></span>
+            <span class="separador">|</span>
+            <span id="especie-personagem"></span>
+        </div>
+        <p><strong>Sua personalidade é:</strong> <span id="personalidade-personagem"></span></p>
+        <p><strong>Sua frase do dia é:</strong> <span id="frase-personagem"></span></p>
+    </div>
+
+    <section class="painel-externo">
+        <div class="titulo-container" >
+            <h2 class="titulo-painel">Galeria de Personagens</h2>
+            <button id="botao-rerolar">⟳</button>
+        </div>
+        <div id="painel-personagens" class="painel-grid"></div>
+    </section>
+
+
+    <script src="CAOQUELABRANAOMORTY.js"></script>
+</body>
+</html>
